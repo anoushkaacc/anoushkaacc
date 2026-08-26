@@ -6,7 +6,7 @@
 
 [![ISRO Project](https://img.shields.io/badge/ISRO%20Granted%20Project-IISER%20Trivandrum-534AB7?style=flat-square)](https://www.iisertvm.ac.in/)
 [![Industry Internship](https://img.shields.io/badge/Industry%20Internship-SECL%20Bilaspur%20HQ-2E7D32?style=flat-square)](https://www.secl-cil.in/)
-[![IEEE IoT Journal](https://img.shields.io/badge/IEEE%20IoT%20Journal-Under%20Review-00629B?style=flat-square&logo=ieee&logoColor=white)]()
+[![IEEE IoT Journal](https://img.shields.io/badge/IEEE%20IoT%20Journal-Accepted-00629B?style=flat-square&logo=ieee&logoColor=white)]()
 [![NeurIPS 2026](https://img.shields.io/badge/NeurIPS%202026-Under%20Review-6a0dad?style=flat-square)]()
 [![IEEE IoT Journal Reviewer](https://img.shields.io/badge/IEEE%20IoT%20Journal-Peer%20Reviewer-00629B?style=flat-square&logo=ieee&logoColor=white)](https://www.webofscience.com/wos/author/record/QJU-4663-2026)
 
