@@ -16,21 +16,10 @@
 
 ## Publications
 
-**[1] Machine Unlearning with Multi-Agent Reinforcement Learning**
-`NeurIPS 2026` · Under Review · [![GitHub](https://img.shields.io/badge/GitHub-Machine--Unlearning--with--MARL-181717?style=flat-square&logo=github)](https://github.com/anoushkaacc/Machine-Unlearning-with-MARL)
-
-A framework for selective knowledge removal in multi-agent environments, targeting system stability under forgetting, reduced retraining cost, and privacy-preserving adaptive policy behavior across agent populations.
-
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![Reinforcement Learning](https://img.shields.io/badge/Reinforcement%20Learning-MARL-9B59B6?style=flat-square)
-![Machine Unlearning](https://img.shields.io/badge/Machine%20Unlearning-Privacy%20AI-534AB7?style=flat-square)
-
-<br>
-
-**[2] MarTA-Net: A Terrain-Aware U-Net Enhanced with Convolutional Block Attention Modules for Martian Surface Segmentation**
+**[1] MarTA-Net: A Terrain-Aware U-Net Enhanced with Convolutional Block Attention Modules for Martian Surface Segmentation**
 `IEEE Internet of Things Journal` · Regular Article · Accepted · `Manuscript ID: IoT-63723-2026.R1` · [![GitHub](https://img.shields.io/badge/GitHub-Mars--surface--segmentation-181717?style=flat-square&logo=github)](https://github.com/anoushkaacc/Mars-surface-segmentation)
 
-Proposes a CBAM-augmented U-Net for multiclass Martian terrain segmentation on CTX and HiRISE imagery. Achieves **+12% mIoU** over baseline through systematic ablation studies on architectural modifications. Submitted Dec 2025.
+Proposes a CBAM-augmented U-Net for multiclass Martian terrain segmentation on CTX and HiRISE imagery. Achieves **+12% mIoU** over baseline through systematic ablation studies on architectural modifications. Submitted Dec 2025. Accepted Aug 2026.
 
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 ![CUDA](https://img.shields.io/badge/CUDA-76B900?style=flat-square&logo=nvidia&logoColor=white)
